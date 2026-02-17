@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodigy Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="bg-glow">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <div class="container glass">
+        <header>
+            <div class="logo">
+                <div class="logo-icon-container">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="logo-svg">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                </div>
+                <h1>Stopwatch <span class="pro-tag">PRO</span></h1>
+            </div>
+        </header>
+
+        <main class="stopwatch-interface">
+            <div class="display-container">
+                <div class="time-display" id="mainDisplay">
+                    <span id="minutes">00</span>:<span id="seconds">00</span><span class="ms-small">.<span
+                            id="milliseconds">00</span></span>
+                </div>
+                <div class="display-glow"></div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">
+                    <span class="btn-text">Start</span>
+                    <div class="btn-glow"></div>
+                </button>
+                <div class="sub-controls">
+                    <button id="pauseBtn" class="btn btn-secondary" disabled>Pause</button>
+                    <button id="resetBtn" class="btn btn-danger" disabled>Reset</button>
+                    <button id="lapBtn" class="btn btn-accent" disabled>Lap</button>
+                </div>
+            </div>
+        </main>
+
+        <section class="laps-section">
+            <div class="laps-header">
+                <span>Laps</span>
+                <span id="lapsCount">0</span>
+            </div>
+            <ul id="lapsList" class="laps-list custom-scrollbar">
+                <!-- Laps will appear here -->
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
